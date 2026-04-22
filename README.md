@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hi, I'm Anmolpreet Kaur
 
-<!--
-**bhathalanmols/bhathalanmols** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Computer Science Student  
+📍 Patiala, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🤖 Interested in AI, Machine Learning & Data Science  
+- 📊 Exploring Data Analysis & Business Insights  
+- 💡 Love building real-world impactful projects  
+- 🎯 Actively looking for internships (AI / Data / Analyst roles)
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: Python, C++, JavaScript  
+- 📊 Libraries: Pandas, NumPy, Matplotlib  
+- 🤖 ML: Scikit-learn, basic Deep Learning  
+- 🌐 Web: HTML, CSS  
+- 🛢️ Database: SQL  
+
+---
+
+## 📌 Projects
+- 🧠 Cold Email Generator (LLM-based)  
+- ❤️ Heart Disease Prediction System  
+- 👥 Crowd Detection using Computer Vision  
+
+---
+
+## 🌱 Currently Learning
+- Advanced Machine Learning  
+- Data Structures & Algorithms  
+- Real-world AI applications  
+
+---
+
+## 🤝 Open to Collaborate
+- AI / ML Projects  
+- Data Analysis Projects  
+- Open Source  
+
+---
+
+## 📫 Contact Me
+- 💼 LinkedIn: https://www.linkedin.com/in/anmol-bhathal-602522295  
+- 📧 Email: bhathalanmols@gmail.com
+
+---
+
+## ⚡ Fun Fact
+I like combining AI + real-world problems + creativity 🚀
